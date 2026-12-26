@@ -58,8 +58,6 @@ Filters by category/region
 
 Interactive charts for deep dives
 
-
-
 📈 Results & Insights
 
 e.g., "Product X contributes 40% of revenue"
