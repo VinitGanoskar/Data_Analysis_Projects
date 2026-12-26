@@ -58,11 +58,10 @@ Filters by category/region
 
 Interactive charts for deep dives
 
-📌 Screenshot 2025-10-16 215241
+
 
 📈 Results & Insights
 
-Screenshot 2025-10-16 214207
 e.g., "Product X contributes 40% of revenue"
 
 e.g., "Customer churn is highest in Region Y"
