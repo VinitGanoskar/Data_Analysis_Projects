@@ -43,10 +43,10 @@ Price statistics use listings with a price above $0. Counts use all 48,895 listi
 
 | Area | Techniques | Files |
 |---|---|---|
-| Data cleaning (Excel) | Data profiling, data quality audit, data dictionary, cleaning log, flag columns, pivot tables, COUNTIFS/SUMIFS | `02_Excel/` |
-| SQL analysis (SQL Server) | Joins, subqueries, CTEs, window functions (ROW_NUMBER), aggregation (GROUP BY, HAVING), CASE, NULL handling, date functions, views | `03_SQL/` |
-| EDA (Python, Pandas) | Data wrangling, missing value handling, outlier detection, distribution analysis, data visualization | `04_Python/` |
-| Business intelligence (Power BI) | Power Query, data modeling (table relationship), DAX measures, interactive dashboard, synced slicers | `06_PowerBI/` |
+| Data cleaning (Excel) | Data profiling, data quality audit, data dictionary, cleaning log, flag columns, pivot tables, COUNTIFS/SUMIFS | `Excel/` |
+| SQL analysis (SQL Server) | Joins, subqueries, CTEs, window functions (ROW_NUMBER), aggregation (GROUP BY, HAVING), CASE, NULL handling, date functions, views | `SQL/` |
+| EDA (Python, Pandas) | Data wrangling, missing value handling, outlier detection, distribution analysis, data visualization | `Python/` |
+| Business intelligence (Power BI) | Power Query, data modeling (table relationship), DAX measures, interactive dashboard, synced slicers | `PowerBI/` |
 
 ## Data quality
 
@@ -68,7 +68,7 @@ Issues were flagged and documented instead of deleted.
 
 ## Dataset
 
-- **File:** `AB_NYC_2019.csv` (New York City Airbnb Open Data), kept unchanged in `01_Data/raw/`
+- **File:** `AB_NYC_2019.csv` (New York City Airbnb Open Data), kept unchanged in `Data/raw/`
 - **Size:** 48,895 rows, 16 columns
 - **Period:** 2019 snapshot (last review dates run from 2011 to July 2019)
 - **Source:** <<EDIT: add the download link>>
@@ -84,17 +84,17 @@ Issues were flagged and documented instead of deleted.
 
 ```
 NYC-Airbnb-Listings-Analytics/
-├── 01_Data/
+├── Data/
 │   ├── raw/        AB_NYC_2019.csv
 │   └── cleaned/    cleaned_listings.csv
-├── 02_Excel/       NYC_Airbnb_Working.xlsx, Data_Dictionary.xlsx
-├── 03_SQL/         analytical_queries.sql, views.sql
-├── 04_Python/      Airbnb_Analysis.ipynb, reconciliation.csv
-├── 06_PowerBI/     NYC_Airbnb_Dashboard.pbix
-├── 07_Documentation/  README.md, NYC_Airbnb_Dashboard.pdf, Dashboard_Validation.xlsx
+├── Excel/       NYC_Airbnb_Working.xlsx, Data_Dictionary.xlsx
+├── SQL/         analytical_queries.sql, views.sql
+├── Python/      Airbnb_Analysis.ipynb, reconciliation.csv
+├── PowerBI/     NYC_Airbnb_Dashboard.pbix
+├── Documentation/  README.md, NYC_Airbnb_Dashboard.pdf, Dashboard_Validation.xlsx
 └── screenshots/
 ```
 
 ## How to open the dashboard
 
-Open `06_PowerBI/NYC_Airbnb_Dashboard.pbix` in Power BI Desktop. The data is stored inside the file, so no database connection is needed. The map visual needs an internet connection.
+Open `AirbnbNYC_Dashboard.pbix` in Power BI Desktop. The data is stored inside the file, so no database connection is needed. The map visual needs an internet connection.
