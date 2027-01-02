@@ -19,8 +19,7 @@ This descriptive analysis gives hosts, prospective hosts and marketplace teams a
 
 ## Dashboard
 
-PDF version: NYC_Airbnb_Analysis/NYC_Airbnb_Dashboard.pdf
-
+PDF version:
 ## Business questions
 
 1. Which borough has the most listings?
