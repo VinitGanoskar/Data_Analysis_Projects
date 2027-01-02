@@ -19,10 +19,7 @@ This descriptive analysis gives hosts, prospective hosts and marketplace teams a
 
 ## Dashboard
 
-![Page 1: Market Atlas](NYC_Airbnb_Analysis/01_dashboard_page1_overview.png)
-![Page 2: Pricing and Hosts](screenshots/02_dashboard_page2_pricing_hosts.png)
-
-PDF version: [`07_Documentation/NYC_Airbnb_Dashboard.pdf`](07_Documentation/NYC_Airbnb_Dashboard.pdf)
+PDF version:
 
 ## Business questions
 
