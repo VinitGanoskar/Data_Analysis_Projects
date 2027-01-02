@@ -71,7 +71,7 @@ Issues were flagged and documented instead of deleted.
 - **File:** `AB_NYC_2019.csv` (New York City Airbnb Open Data), kept unchanged in `Data/raw/`
 - **Size:** 48,895 rows, 16 columns
 - **Period:** 2019 snapshot (last review dates run from 2011 to July 2019)
-- **Source:** <<EDIT: add the download link>>
+- **Source:** Open Source
 
 ## Limitations
 
