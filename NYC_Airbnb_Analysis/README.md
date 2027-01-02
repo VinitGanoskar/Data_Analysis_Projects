@@ -19,7 +19,7 @@ This descriptive analysis gives hosts, prospective hosts and marketplace teams a
 
 ## Dashboard
 
-PDF version:
+PDF version: NYC_Airbnb_Analysis/NYC_Airbnb_Dashboard.pdf
 
 ## Business questions
 
